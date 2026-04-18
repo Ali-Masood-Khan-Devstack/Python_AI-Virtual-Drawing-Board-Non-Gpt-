@@ -1,0 +1,42 @@
+Virtual Air Canvas Tutorial - By Ali
+==================================
+
+Welcome to the Virtual Air Canvas! This application allows you to draw in the air using your webcam.
+
+1. Getting Started:
+-----------------
+- Ensure your webcam is connected and the room is well-lit.
+- Run the script: `python air_canvas.py`
+
+2. Interaction Modes:
+-------------------
+The app tracks your hand and switches modes based on your fingers:
+
+- HOVER / SELECTION MODE (Two Fingers Up):
+  Lift both your INDEX and MIDDLE fingers.
+  In this mode, you can move your hand around without drawing.
+  Point at the top buttons to select a color, use the eraser, or clear the canvas.
+
+- DRAWING MODE (One Finger Up):
+  Lift only your INDEX finger (keep the middle finger down).
+  Move your index finger to draw continuous lines on the screen.
+
+3. Tools & UI:
+-------------
+At the top of the screen, you will see a modern glassmorphic navigation bar:
+- BLUE, GREEN, RED, YELLOW: Select high-end colors for drawing.
+- ERASER: Use this to remove specific parts of your drawing.
+- CLEAR: Instantly wipes the entire canvas clean.
+
+4. Keyboard Controls:
+--------------------
+- Press 'z': UNDO the last stroke. (Stores up to 40 movements in HD).
+- Press 'q': QUIT and close the application.
+
+5. Tips for Best Results:
+------------------------
+- Keep your hand within the camera's view.
+- Make sure your fingers are clearly separated when in Selection Mode.
+- Move slowly for more precise drawing (Smoothing algorithm is active).
+
+Enjoy your digital creation!

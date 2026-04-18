@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.idea/
+.vscode/
+*.pyc
+*.pyo
+*.pyd
+.db
+.sqlite3
+# MediaPipe model is large but included in this repo for ease of use.
+# If you prefer to download it manually, uncomment the line below:
+# hand_landmarker.task
